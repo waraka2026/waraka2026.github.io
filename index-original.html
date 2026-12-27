@@ -1140,22 +1140,15 @@
     .contact-line-qr img { display: block; width: 320px; max-width: 100%; height: auto; }
     @media (max-width: 680px) { .contact-line-qr img { width: 240px; } }
     .contact-line-note { margin: 0; font-size: 13px; line-height: 1.6; text-align: center; color: #6b6a80; }
-    /* ガジェット記録 / 綴の間: transparent cut-out screenshots on a tinted panel */
+    /* ガジェット記録 / 綴の間: same image treatment as 栞 / ミッドナイト (no panel behind the screenshot) */
     .project-card.gadget-blue { background: #c9d6ff; }
     .project-card.tsuzuri-green { background: #d5e3cf; }
     .project-card.gadget-blue .project-image,
-    .project-card.tsuzuri-green .project-image { padding: 28px; }
-    .project-card.gadget-blue .project-image { background: linear-gradient(145deg, #f3f6ff 0%, #a9bdff 100%); }
-    .project-card.tsuzuri-green .project-image { background: linear-gradient(145deg, #fbfaf2 0%, #b4ccae 100%); }
+    .project-card.tsuzuri-green .project-image { min-height: 0; border: 0; border-radius: 0; background: transparent; overflow: visible; }
     .project-card.gadget-blue .project-image img,
     .project-card.tsuzuri-green .project-image img { height: auto; max-height: none; padding: 0; }
-    .project-card.gadget-blue .project-image img { width: min(100%, 250px); filter: drop-shadow(0 12px 18px rgba(31,36,86,.32)); }
-    .project-card.tsuzuri-green .project-image img { max-width: 617px; filter: drop-shadow(0 10px 16px rgba(47,66,45,.3)); }
-    @media (max-width: 680px) {
-      .project-card.gadget-blue .project-image,
-      .project-card.tsuzuri-green .project-image { padding: 18px; }
-      .project-card.gadget-blue .project-image img { width: min(78%, 230px); }
-    }
+    .project-card.gadget-blue .project-image img { width: min(78%, 270px); filter: drop-shadow(5px 5px 0 rgba(37,36,61,.16)); }
+    .project-card.tsuzuri-green .project-image img { max-width: 617px; border: 1.5px solid rgba(37,36,61,.75); border-radius: 18px; box-shadow: 5px 5px 0 rgba(37,36,61,.16); background: #fff; }
 </style>
 </head>
 <body>
