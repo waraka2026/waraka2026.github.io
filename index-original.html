@@ -1092,33 +1092,22 @@
     .project-link-row { display: flex; align-items: center; gap: 16px; margin-top: 20px; }
     .project-link-row b { margin-top: 0; padding-top: 0; }
     .project-link-row .project-qr { width: 112px; height: 112px; flex: none; background: #fff; border: 1.5px solid var(--ink); border-radius: 12px; padding: 6px; }
-    /* 9board card (制作実績 + 自己紹介の最新情報): screenshot on the left, logo > QR > copy on the right */
-    .nineboard-card { grid-template-columns: minmax(200px, 300px) minmax(0, 1fr); grid-template-rows: auto 1fr; grid-template-areas: "shot logo" "shot body"; align-items: start; gap: 16px 28px; }
-    .nineboard-card .nineboard-shot { grid-area: shot; aspect-ratio: 720 / 1082; max-height: none; }
-    .nineboard-card .nineboard-shot img { object-fit: cover; object-position: center top; }
-    .nineboard-card .nineboard-logo { grid-area: logo; margin: 0; border: 0; border-radius: 0; background: transparent; box-shadow: none; overflow: visible; font-size: 0; line-height: 0; }
-    .nineboard-card .nineboard-logo img { display: block; width: 78%; max-width: 420px; height: auto; margin: 0 auto; }
-    .nineboard-card .news-card-body { grid-area: body; align-self: stretch; }
-    .nineboard-card .nineboard-qr-group { display: grid; grid-template-columns: repeat(2, minmax(0, 150px)); gap: 14px; justify-content: center; }
-    .nineboard-card .nineboard-qr-group a { display: block; border: 1.5px solid var(--ink); border-radius: 14px; background: #fff; overflow: hidden; transition: transform .2s ease, box-shadow .2s ease; }
-    .nineboard-card .nineboard-qr-group a:hover { transform: translate(-2px, -2px); box-shadow: 4px 4px 0 var(--ink); }
-    .nineboard-card .nineboard-qr-group img { display: block; width: 100%; height: auto; }
-    .nineboard-card .nineboard-copy { margin: 18px 0; font-size: clamp(14px, 1.5vw, 16px); font-weight: 700; line-height: 1.75; text-align: center; }
-    .nineboard-card .news-card-link { flex-wrap: wrap; }
-    .about-nineboard-news { grid-template-rows: auto auto 1fr; grid-template-areas: "shot head" "shot logo" "shot body"; }
-    .about-nineboard-news .news-card-head { grid-area: head; margin-bottom: 0; }
-    @media (max-width: 900px) {
-      .nineboard-card { grid-template-columns: 1fr; grid-template-rows: none; grid-template-areas: "logo" "shot" "body"; gap: 16px; }
-      .about-nineboard-news { grid-template-areas: "head" "logo" "shot" "body"; }
-      .nineboard-card .nineboard-shot { width: min(100%, 320px); justify-self: center; }
-      .nineboard-card .nineboard-qr-group { justify-content: center; }
-      .nineboard-card .nineboard-copy { text-align: center; }
-    }
+    /* 最新情報 (自己紹介): text links only, newest first */
+    .news-list { margin-top: 28px; border: 2px solid var(--ink); border-radius: 28px; padding: 22px 26px 12px; background: var(--blue); }
+    .news-list h3 { margin: 0 0 8px; font-size: 22px; }
+    .news-list ul { list-style: none; margin: 0; padding: 0; }
+    .news-list li { display: flex; align-items: baseline; gap: 14px; padding: 13px 0; border-top: 1px solid rgba(37,36,61,.2); }
+    .news-list li:first-child { border-top: 0; }
+    .news-tag { flex: none; width: 76px; border: 1px solid var(--ink); border-radius: 999px; padding: 3px 0; background: #fff; font-size: 11px; font-weight: 700; text-align: center; }
+    .news-text { font-size: 15px; font-weight: 700; line-height: 1.6; }
+    .news-text a { color: var(--ink); text-decoration: underline; text-decoration-color: rgba(37,36,61,.35); text-underline-offset: 4px; }
+    .news-text a:hover { text-decoration-color: currentColor; }
+    .news-text .news-sub { display: inline-block; margin-left: 14px; font-size: 12.5px; }
     @media (max-width: 680px) {
-      .nineboard-card .nineboard-shot { width: min(78%, 300px); }
-      .nineboard-card .nineboard-qr-group { grid-template-columns: repeat(2, minmax(0, 120px)); gap: 10px; }
-      .nineboard-card .nineboard-qr-group a { border-radius: 12px; }
-      .nineboard-card .nineboard-copy { margin: 14px 0; font-size: 13.5px; }
+      .news-list { padding: 18px 16px 8px; border-radius: 22px; }
+      .news-list li { flex-direction: column; gap: 7px; }
+      .news-text { font-size: 14px; }
+      .news-text .news-sub { display: block; margin: 6px 0 0; }
     }
     .about-grid { align-items: stretch; }
     .about-grid .about-text { display: flex; flex-direction: column; justify-content: center; }
@@ -1495,23 +1484,15 @@
             <article><b>PC・スマホサポート</b><p>基本操作、設定、便利な使い方などをわかりやすくサポート。</p></article>
           </div>
 
-          <div class="news-card nineboard-card about-nineboard-news">
-            <div class="news-card-image nineboard-shot">
-              <img src="assets/9board-screen.webp" alt="9boardの配置図画面（スマホ版）" width="720" height="1082" loading="lazy" />
-            </div>
-            <div class="news-card-head">
-              <h3>最新情報</h3>
-              <p class="news-card-date">2026年9月　ChatGPTとClaudeCodeで作成</p>
-            </div>
-            <p class="nineboard-logo"><img src="assets/9board-logo.webp?v=20261012" alt="9board" width="1200" height="295" loading="lazy" /></p>
-            <div class="news-card-body">
-              <div class="nineboard-qr-group">
-                <a href="https://9board.jp/" target="_blank" rel="noopener" aria-label="9board公式サイトを開く"><img src="assets/9board-site-qr.webp" alt="9board公式サイトのQRコード https://9board.jp/" width="800" height="800" loading="lazy" /></a>
-                <a href="https://lin.ee/YVTe3bi" target="_blank" rel="noopener" aria-label="9board公式LINEを友だち追加"><img src="assets/9board-line-qr.webp" alt="9board公式LINE 友だち追加のQRコード" width="800" height="800" loading="lazy" /></a>
-              </div>
-              <p class="nineboard-copy">配置図・スコア・対戦記録をスマホで。<br />練習も試合も支えるビリヤードツール。</p>
-            </div>
-          </div>
+          <section class="news-list">
+            <h3>最新情報</h3>
+            <ul>
+              <li><span class="news-tag">Kindle本</span><span class="news-text"><a href="https://www.amazon.co.jp/dp/B0HNWJ7STX" target="_blank" rel="noopener">『なんか気になるを考えてみた』を出版しました ↗</a></span></li>
+              <li><span class="news-tag">アプリ</span><span class="news-text"><a href="https://tsuzuri-editor.github.io/tsuzuri/" target="_blank" rel="noopener">原稿を書くWindowsアプリ「綴の間」を公開しました ↗</a></span></li>
+              <li><span class="news-tag">アプリ</span><span class="news-text"><a href="https://gadget-manager.github.io/" target="_blank" rel="noopener">ガジェット管理アプリ「ガジェット記録」を公開しました ↗</a></span></li>
+              <li><span class="news-tag">アプリ</span><span class="news-text"><a href="https://9board.jp/" target="_blank" rel="noopener">ビリヤードアプリ「9board」を公開しました ↗</a><a class="news-sub" href="https://lin.ee/YVTe3bi" target="_blank" rel="noopener">公式LINEはこちら ↗</a></span></li>
+            </ul>
+          </section>
         </div>
       </article>
 
