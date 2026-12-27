@@ -1140,6 +1140,22 @@
     .contact-line-qr img { display: block; width: 320px; max-width: 100%; height: auto; }
     @media (max-width: 680px) { .contact-line-qr img { width: 240px; } }
     .contact-line-note { margin: 0; font-size: 13px; line-height: 1.6; text-align: center; color: #6b6a80; }
+    /* ガジェット記録 / 綴の間: transparent cut-out screenshots on a tinted panel */
+    .project-card.gadget-blue { background: #c9d6ff; }
+    .project-card.tsuzuri-green { background: #d5e3cf; }
+    .project-card.gadget-blue .project-image,
+    .project-card.tsuzuri-green .project-image { padding: 28px; }
+    .project-card.gadget-blue .project-image { background: linear-gradient(145deg, #f3f6ff 0%, #a9bdff 100%); }
+    .project-card.tsuzuri-green .project-image { background: linear-gradient(145deg, #fbfaf2 0%, #b4ccae 100%); }
+    .project-card.gadget-blue .project-image img,
+    .project-card.tsuzuri-green .project-image img { height: auto; max-height: none; padding: 0; }
+    .project-card.gadget-blue .project-image img { width: min(100%, 250px); filter: drop-shadow(0 12px 18px rgba(31,36,86,.32)); }
+    .project-card.tsuzuri-green .project-image img { max-width: 617px; filter: drop-shadow(0 10px 16px rgba(47,66,45,.3)); }
+    @media (max-width: 680px) {
+      .project-card.gadget-blue .project-image,
+      .project-card.tsuzuri-green .project-image { padding: 18px; }
+      .project-card.gadget-blue .project-image img { width: min(78%, 230px); }
+    }
 </style>
 </head>
 <body>
@@ -1274,6 +1290,34 @@
 <p><strong>☁️ Googleアカウントで同期：</strong>サインインするだけでデータを自動同期。機種変更後もすべての記録が引き継げます。</p>
 <p><strong>🔍 検索・フィルター：</strong>タイトル・著者・タグで検索。ステータス絞り込みと並び替えで見たい本をすぐ見つけられます。</p></div>
 <div class="project-link-row"><img class="project-qr" src="assets/shiori-site-qr.svg" alt="栞アプリへのQRコード" width="112" height="112" /><b>サイトを見る ↗</b></div>
+              </div>
+            </a>
+
+            <a class="project-card gadget-blue" href="https://gadget-manager.github.io/" target="_blank" rel="noopener">
+              <div class="project-image"><img src="assets/gadget-manager-screen.webp" alt="ガジェット記録の所有中一覧画面" width="334" height="634" loading="lazy" /></div>
+              <div class="project-info">
+                <span class="label">Webアプリ</span>
+                <h3>ガジェット記録</h3>
+                <p>ガジェットの購入・売却・損益をまとめて記録できる、無料の管理アプリ。</p>
+                <div class="app-features"><p><strong>📦 一覧：</strong>所有数・総購入額・累計収益をひと目で確認。</p>
+<p><strong>🔗 かんたん登録：</strong>商品ページのURLから商品名・画像・価格を自動入力。</p>
+<p><strong>💰 売却と収支：</strong>売却額を入れると損益を自動計算。月別グラフも表示。</p>
+<p><strong>☁️ 同期：</strong>Googleログインで、スマホでもパソコンでも同じデータ。</p></div>
+                <div class="project-link-row"><img class="project-qr" src="assets/gadget-manager-site-qr.svg" alt="ガジェット記録へのQRコード" width="112" height="112" /><b>サイトを見る ↗</b></div>
+              </div>
+            </a>
+
+            <a class="project-card tsuzuri-green" href="https://tsuzuri-editor.github.io/tsuzuri/" target="_blank" rel="noopener">
+              <div class="project-image"><img src="assets/tsuzuri-screen.webp" alt="綴の間の縦書き編集画面" width="617" height="417" loading="lazy" /></div>
+              <div class="project-info">
+                <span class="label">Windowsアプリ</span>
+                <h3>綴の間</h3>
+                <p>Kindle本や台本などの原稿を書いて、そのまま電子書籍に仕上げられる無料アプリ。</p>
+                <div class="app-features"><p><strong>✍️ 縦書き・横書き：</strong>ルビ、縦中横、画像の挿入にも対応。</p>
+<p><strong>🎭 台本モード：</strong>場面・人物名・セリフ・ト書きを書き分け。</p>
+<p><strong>📖 ページ確認：</strong>読者が見る形でプレビュー。</p>
+<p><strong>📤 書き出し：</strong>EPUB・Word・PDFに対応。</p></div>
+                <div class="project-link-row"><img class="project-qr" src="assets/tsuzuri-site-qr.svg" alt="綴の間へのQRコード" width="112" height="112" /><b>サイトを見る ↗</b></div>
               </div>
             </a>
 
