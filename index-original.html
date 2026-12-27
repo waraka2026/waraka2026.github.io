@@ -1098,7 +1098,8 @@
     .news-list ul { list-style: none; margin: 0; padding: 0; }
     .news-list li { display: flex; align-items: baseline; gap: 14px; padding: 13px 0; border-top: 1px solid rgba(37,36,61,.2); }
     .news-list li:first-child { border-top: 0; }
-    .news-tag { flex: none; width: 76px; border: 1px solid var(--ink); border-radius: 999px; padding: 3px 0; background: #fff; font-size: 11px; font-weight: 700; text-align: center; }
+    .news-tag { flex: none; width: 76px; border: 1px solid var(--ink); border-radius: 999px; padding: 3px 0; background: #fff; font-size: 11px; font-weight: 700; text-align: center; color: var(--ink); text-decoration: none; transition: .18s ease; }
+    .news-tag:hover { background: var(--ink); color: #fff; }
     .news-text { font-size: 15px; font-weight: 700; line-height: 1.6; }
     .news-text a { color: var(--ink); text-decoration: underline; text-decoration-color: rgba(37,36,61,.35); text-underline-offset: 4px; }
     .news-text a:hover { text-decoration-color: currentColor; }
@@ -1247,7 +1248,7 @@
 
         <section class="work-category" data-work-panel="web">
           <div class="project-list">
-            <a class="project-card mint nineboard-work" href="https://9board.jp/" target="_blank" rel="noopener">
+            <a id="works-web-9board" class="project-card mint nineboard-work" href="https://9board.jp/" target="_blank" rel="noopener">
               <div class="project-image"><img src="assets/9board-screen.webp" alt="9boardの配置図画面（スマホ版）" width="720" height="1082" loading="lazy" /></div>
               <div class="project-info">
                 <span class="label">Webアプリ</span>
@@ -1277,7 +1278,7 @@
               </div>
             </a>
 
-            <a class="project-card gadget-blue" href="https://gadget-manager.github.io/" target="_blank" rel="noopener">
+            <a id="works-web-gadget" class="project-card gadget-blue" href="https://gadget-manager.github.io/" target="_blank" rel="noopener">
               <div class="project-image"><img src="assets/gadget-manager-screen.webp" alt="ガジェット記録の所有中一覧画面" width="334" height="634" loading="lazy" /></div>
               <div class="project-info">
                 <span class="label">Webアプリ</span>
@@ -1291,7 +1292,7 @@
               </div>
             </a>
 
-            <a class="project-card tsuzuri-green" href="https://tsuzuri-editor.github.io/tsuzuri/" target="_blank" rel="noopener">
+            <a id="works-web-tsuzuri" class="project-card tsuzuri-green" href="https://tsuzuri-editor.github.io/tsuzuri/" target="_blank" rel="noopener">
               <div class="project-image"><img src="assets/tsuzuri-screen.webp" alt="綴の間の縦書き編集画面" width="617" height="417" loading="lazy" /></div>
               <div class="project-info">
                 <span class="label">Windowsアプリ</span>
@@ -1487,10 +1488,10 @@
           <section class="news-list">
             <h3>最新情報</h3>
             <ul>
-              <li><span class="news-tag">Kindle本</span><span class="news-text"><a href="https://www.amazon.co.jp/dp/B0HNWJ7STX" target="_blank" rel="noopener">『なんか気になるを考えてみた』を出版しました ↗</a></span></li>
-              <li><span class="news-tag">アプリ</span><span class="news-text"><a href="https://tsuzuri-editor.github.io/tsuzuri/" target="_blank" rel="noopener">原稿を書くWindowsアプリ「綴の間」を公開しました ↗</a></span></li>
-              <li><span class="news-tag">アプリ</span><span class="news-text"><a href="https://gadget-manager.github.io/" target="_blank" rel="noopener">ガジェット管理アプリ「ガジェット記録」を公開しました ↗</a></span></li>
-              <li><span class="news-tag">アプリ</span><span class="news-text"><a href="https://9board.jp/" target="_blank" rel="noopener">ビリヤードアプリ「9board」を公開しました ↗</a><a class="news-sub" href="https://lin.ee/YVTe3bi" target="_blank" rel="noopener">公式LINEはこちら ↗</a></span></li>
+              <li><a class="news-tag" href="https://www.amazon.co.jp/dp/B0HNWJ7STX" target="_blank" rel="noopener" aria-label="『なんか気になるを考えてみた』をAmazonで見る">Kindle本</a><span class="news-text"><a href="https://www.amazon.co.jp/dp/B0HNWJ7STX" target="_blank" rel="noopener">『なんか気になるを考えてみた』を出版しました ↗</a></span></li>
+              <li><a class="news-tag" href="#works-web-tsuzuri" aria-label="制作実績の綴の間を見る">アプリ</a><span class="news-text"><a href="https://tsuzuri-editor.github.io/tsuzuri/" target="_blank" rel="noopener">原稿を書くWindowsアプリ「綴の間」を公開しました ↗</a></span></li>
+              <li><a class="news-tag" href="#works-web-gadget" aria-label="制作実績のガジェット記録を見る">アプリ</a><span class="news-text"><a href="https://gadget-manager.github.io/" target="_blank" rel="noopener">ガジェット管理アプリ「ガジェット記録」を公開しました ↗</a></span></li>
+              <li><a class="news-tag" href="#works-web-9board" aria-label="制作実績の9boardを見る">アプリ</a><span class="news-text"><a href="https://9board.jp/" target="_blank" rel="noopener">ビリヤードアプリ「9board」を公開しました ↗</a><a class="news-sub" href="https://lin.ee/YVTe3bi" target="_blank" rel="noopener">公式LINEはこちら ↗</a></span></li>
             </ul>
           </section>
         </div>
@@ -1574,6 +1575,13 @@
       if (location.hash !== '#' + name) history.replaceState(null, '', '#' + name);
     }
 
+    function scrollToCard(card, smooth) {
+      const menuStyle = getComputedStyle(menu);
+      const offset = menuStyle.position === 'sticky' ? (parseFloat(menuStyle.top) || 0) + menu.offsetHeight : 0;
+      card.style.scrollMarginTop = offset + 18 + 'px';
+      window.scrollTo({ top: card.getBoundingClientRect().top + window.scrollY - offset - 18, behavior: smooth ? 'smooth' : 'auto' });
+    }
+
     function openFromHash(shouldScroll) {
       const name = decodeURIComponent(location.hash.replace('#', ''));
       if (!name || name === 'top') return;
@@ -1582,6 +1590,14 @@
       } else if (name.startsWith('works-') && workNames.includes(name.slice(6))) {
         showWork(name.slice(6));
         showPage('works', shouldScroll);
+      } else {
+        /* a single work card, e.g. #works-web-gadget */
+        const card = document.getElementById(name);
+        const panel = card && card.closest('[data-work-panel]');
+        if (!panel) return;
+        showWork(panel.dataset.workPanel);
+        showPage('works', false);
+        requestAnimationFrame(() => scrollToCard(card, shouldScroll));
       }
     }
 
@@ -1596,6 +1612,8 @@
     if (location.hash) {
       openFromHash(false);
       setTimeout(() => {
+        const card = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+        if (card && card.closest('[data-work-panel]')) return scrollToCard(card, false);
         const menuTop = menu.getBoundingClientRect().top + window.scrollY;
         window.scrollTo({ top: menuTop - 82 });
       }, 60);
