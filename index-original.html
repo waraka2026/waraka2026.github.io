@@ -1149,6 +1149,8 @@
     .project-card.tsuzuri-green .project-image img { height: auto; max-height: none; padding: 0; }
     .project-card.gadget-blue .project-image img { width: min(78%, 270px); filter: drop-shadow(5px 5px 0 rgba(37,36,61,.16)); }
     .project-card.tsuzuri-green .project-image img { max-width: 617px; border: 1.5px solid rgba(37,36,61,.75); border-radius: 18px; box-shadow: 5px 5px 0 rgba(37,36,61,.16); background: #fff; }
+    .project-card.nineboard-work .project-image { min-height: 0; border: 0; border-radius: 0; background: transparent; overflow: visible; }
+    .project-card.nineboard-work .project-image img { width: min(78%, 300px); height: auto; max-height: none; padding: 0; border: 1.5px solid rgba(37,36,61,.75); border-radius: 18px; box-shadow: 5px 5px 0 rgba(37,36,61,.16); }
 </style>
 </head>
 <body>
@@ -1253,23 +1255,20 @@
 
         <section class="work-category" data-work-panel="web">
           <div class="project-list">
-<div class="news-card nineboard-card portfolio-pool">
-            <div class="news-card-image nineboard-shot">
-              <img src="assets/9board-screen.webp" alt="9boardの配置図画面（スマホ版）" width="720" height="1082" loading="lazy" />
-            </div>
-            <h3 class="nineboard-logo"><img src="assets/9board-logo.webp?v=20261012" alt="9board" width="1200" height="295" loading="lazy" /></h3>
-            <div class="news-card-body">
-              <div class="nineboard-qr-group">
-                <a href="https://9board.jp/" target="_blank" rel="noopener" aria-label="9board公式サイトを開く"><img src="assets/9board-site-qr.webp" alt="9board公式サイトのQRコード https://9board.jp/" width="800" height="800" loading="lazy" /></a>
-                <a href="https://lin.ee/YVTe3bi" target="_blank" rel="noopener" aria-label="9board公式LINEを友だち追加"><img src="assets/9board-line-qr.webp" alt="9board公式LINE 友だち追加のQRコード" width="800" height="800" loading="lazy" /></a>
+            <a class="project-card mint nineboard-work" href="https://9board.jp/" target="_blank" rel="noopener">
+              <div class="project-image"><img src="assets/9board-screen.webp" alt="9boardの配置図画面（スマホ版）" width="720" height="1082" loading="lazy" /></div>
+              <div class="project-info">
+                <span class="label">Webアプリ</span>
+                <h3>9board</h3>
+                <p>ビリヤードの配置図・スコア・対戦記録を、スマホやパソコンで残せる無料のノートアプリ。ChatGPTとClaudeCodeで作成。</p>
+                <div class="app-features"><p><strong>🎱 配置図：</strong>球を台に並べて、矢印で狙うコースを描ける。撞点やメモも残せて、画像保存もOK。</p>
+<p><strong>🔢 スコア：</strong>何先・JPAルールに対応。持ち時間を管理するチェスクロックつき。</p>
+<p><strong>📅 対戦記録：</strong>対戦相手や結果を記録して、一覧やカレンダーで確認。</p>
+<p><strong>💾 バックアップ：</strong>全データをCSVで保存。</p></div>
+                <div class="project-link-row"><img class="project-qr" src="assets/9board-qr.svg" alt="9boardへのQRコード" width="112" height="112" /><b>サイトを見る ↗</b></div>
               </div>
-              <p class="nineboard-copy">配置図・スコア・対戦記録をスマホで。<br />練習も試合も支えるビリヤードツール。</p>
-              <div class="news-card-link">
-                <a href="https://9board.jp/" target="_blank" rel="noopener">https://9board.jp/</a>
-                <p class="news-card-date">2026年9月　ChatGPTとClaudeCodeで作成</p>
-              </div>
-            </div>
-          </div>
+            </a>
+
             <a class="project-card brown" href="https://shiori-official.digitalhack-note.com/" target="_blank" rel="noopener">
               <div class="project-image"><img src="https://raw.githubusercontent.com/waraka2026/waraka2026.github.io/main/assets/shiori.svg" alt="読書管理アプリ 栞" /></div>
               <div class="project-info">
