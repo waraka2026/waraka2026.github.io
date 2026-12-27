@@ -1151,6 +1151,9 @@
     .project-card.tsuzuri-green .project-image img { max-width: 617px; border: 1.5px solid rgba(37,36,61,.75); border-radius: 18px; box-shadow: 5px 5px 0 rgba(37,36,61,.16); background: #fff; }
     .project-card.nineboard-work .project-image { min-height: 0; border: 0; border-radius: 0; background: transparent; overflow: visible; }
     .project-card.nineboard-work .project-image img { width: min(78%, 300px); height: auto; max-height: none; padding: 0; border: 1.5px solid rgba(37,36,61,.75); border-radius: 18px; box-shadow: 5px 5px 0 rgba(37,36,61,.16); }
+    .project-card.plain-shot .project-image { min-height: 0; border: 0; border-radius: 0; background: transparent; overflow: visible; }
+    .project-card.plain-shot .project-image img { width: 100%; height: auto; max-height: none; padding: 0; border: 1.5px solid rgba(37,36,61,.75); border-radius: 18px; box-shadow: 5px 5px 0 rgba(37,36,61,.16); background: #fff; }
+    .project-card.plain-shot.yellow .project-info h3 { font-size: clamp(21px, 2.1vw, 27px); line-height: 1.4; }
 </style>
 </head>
 <body>
@@ -1337,23 +1340,33 @@
 
         <section class="work-category" data-work-panel="note">
           <div class="project-list">
-            <a class="project-card blue" href="https://digitalhack-note.com/" target="_blank" rel="noopener">
-              <div class="project-image"><img class="project-fit" src="assets/wara-log-top.png" alt="wara-log.のトップページ" width="1165" height="773" loading="lazy" /></div>
+            <a class="project-card plain-shot blue" href="https://digitalhack-note.com/" target="_blank" rel="noopener">
+              <div class="project-image"><img src="assets/wara-log-top.png" alt="wara-log.のトップページ" width="1165" height="773" loading="lazy" /></div>
               <div class="project-info">
                 <span class="label">ブログ</span>
                 <h3>wara-log.</h3>
                 <p>本や哲学、心理学、AI、IT、ガジェットなど、日々の「ちょっと気になる」を掘り下げてまとめるブログ。</p>
-                <b>ブログを見る ↗</b>
+                <div class="project-link-row"><img class="project-qr" src="assets/wara-log-site-qr.svg" alt="wara-log.へのQRコード" width="112" height="112" /><b>ブログを見る ↗</b></div>
               </div>
             </a>
 
-            <a class="project-card lavender" href="https://note.com/waraka_okajo6666" target="_blank" rel="noopener">
+            <a class="project-card plain-shot yellow" href="https://note.com/waraka_digiwara" target="_blank" rel="noopener">
+              <div class="project-image"><img src="assets/note-psychology-screen.webp" alt="note「日常の疑問を心理学とリベラルアーツで読み解く」のトップページ" width="1645" height="846" loading="lazy" /></div>
+              <div class="project-info">
+                <span class="label">note</span>
+                <h3>日常の疑問を心理学とリベラルアーツで読み解く</h3>
+                <p>日常でふと気になる疑問を、AIを使いながら心理学・哲学・神話・歴史・東洋思想など、さまざまな視点から読み解いています。</p>
+                <div class="project-link-row"><img class="project-qr" src="assets/note-psychology-site-qr.svg" alt="日常の疑問を心理学とリベラルアーツで読み解くへのQRコード" width="112" height="112" /><b>noteを見る ↗</b></div>
+              </div>
+            </a>
+
+            <a class="project-card plain-shot lavender" href="https://note.com/waraka_okajo6666" target="_blank" rel="noopener">
               <div class="project-image"><img src="https://raw.githubusercontent.com/waraka2026/waraka2026.github.io/main/assets/okajo-note.jpg" alt="オカ女 note" /></div>
               <div class="project-info">
                 <span class="label">note</span>
                 <h3>オカ女 note</h3>
                 <p>オカルト、神秘、民俗、見えない世界の話をまとめています。</p>
-                <b>noteを見る ↗</b>
+                <div class="project-link-row"><img class="project-qr" src="assets/okajo-note-site-qr.svg" alt="オカ女 noteへのQRコード" width="112" height="112" /><b>noteを見る ↗</b></div>
               </div>
             </a>
 
