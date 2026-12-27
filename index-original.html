@@ -1095,6 +1095,8 @@
     /* 最新情報 (自己紹介): text links only, newest first */
     .news-list { margin-top: 28px; border: 2px solid var(--ink); border-radius: 28px; padding: 22px 26px 12px; background: var(--blue); }
     .news-list h3 { margin: 0 0 8px; font-size: 22px; }
+    .news-list h3 small { display: inline-block; margin-left: 12px; font-size: 12px; font-weight: 500; letter-spacing: 0; color: #5d5c75; }
+    .news-list .hint-sp { display: none; }
     .news-list ul { list-style: none; margin: 0; padding: 0; }
     .news-list li { display: flex; align-items: baseline; gap: 14px; padding: 13px 0; border-top: 1px solid rgba(37,36,61,.2); }
     .news-list li:first-child { border-top: 0; }
@@ -1106,6 +1108,9 @@
     .news-text .news-sub { display: inline-block; margin-left: 14px; font-size: 12.5px; }
     @media (max-width: 680px) {
       .news-list { padding: 18px 16px 8px; border-radius: 22px; }
+      .news-list h3 small { display: block; margin: 4px 0 0; line-height: 1.5; }
+      .news-list .hint-pc { display: none; }
+      .news-list .hint-sp { display: inline; }
       .news-list li { flex-direction: column; gap: 7px; }
       .news-text { font-size: 14px; }
       .news-text .news-sub { display: block; margin: 6px 0 0; }
@@ -1486,7 +1491,7 @@
           </div>
 
           <section class="news-list">
-            <h3>最新情報</h3>
+            <h3>最新情報<small>※<span class="hint-pc">左の</span><span class="hint-sp">白い</span>ボタンを押すと、紹介ページに飛びます</small></h3>
             <ul>
               <li><a class="news-tag" href="https://www.amazon.co.jp/dp/B0HNWJ7STX" target="_blank" rel="noopener" aria-label="『なんか気になるを考えてみた』をAmazonで見る">Kindle本</a><span class="news-text"><a href="https://www.amazon.co.jp/dp/B0HNWJ7STX" target="_blank" rel="noopener">『なんか気になるを考えてみた』を出版しました ↗</a></span></li>
               <li><a class="news-tag" href="#works-web-tsuzuri" aria-label="制作実績の綴の間を見る">アプリ</a><span class="news-text"><a href="https://tsuzuri-editor.github.io/tsuzuri/" target="_blank" rel="noopener">原稿を書くWindowsアプリ「綴の間」を公開しました ↗</a></span></li>
